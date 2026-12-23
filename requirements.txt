@@ -1,0 +1,12 @@
+# Pinned to current patched releases. Verified: installs + tests pass on
+# Python 3.12; binary wheels exist for Python 3.14 (see README).
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+SQLAlchemy==2.1.10
+pydantic==2.14.4
+python-multipart==0.0.37
+PyJWT==2.15.1
+httpx==0.29.0
+psycopg[binary]==3.3.10
+Pillow==13.0.0
+pytest==9.2.0

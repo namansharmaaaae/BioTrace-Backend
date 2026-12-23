@@ -1,0 +1,18 @@
+# PostgreSQL for local development (Member 4 owns the database design/hosting).
+# Usage:  docker compose up -d
+# Then set: DATABASE_URL=postgresql+psycopg://biotrace:biotrace@localhost:5432/biotrace
+services:
+  db:
+    image: postgres:16
+    container_name: biotrace-db
+    environment:
+      POSTGRES_DB: biotrace
+      POSTGRES_USER: biotrace
+      POSTGRES_PASSWORD: biotrace
+    ports:
+      - "5432:5432"
+    volumes:
+      - biotrace_pgdata:/var/lib/postgresql/data
+
+volumes:
+  biotrace_pgdata:
